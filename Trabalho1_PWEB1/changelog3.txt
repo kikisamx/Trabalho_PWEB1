@@ -71,3 +71,22 @@ Modificado:
 
 Corrigido:
 - Conflito de merge no login.html ao puxar o repositório remoto.
+
+Entrega final
+
+Adicionado:
+- Bootstrap 5 como dependência do frontend Vite.
+- Pasta frontend/public com o favicon oficial e os arquivos JSON de notícias,
+  projetos e tesouro em data/.
+- Carregamento dos dados JSON por Fetch.
+- Opção para reabrir as configurações de cookies.
+- Rotas React para as páginas públicas e para os painéis administrativos.
+
+Modificado:
+- Páginas que antes eram acessadas separadamente agora são exibidas pelas
+  rotas da aplicação React com Vite, reutilizando o conteúdo HTML existente.
+- Login e painel administrativo implementados como componentes JSX.
+- Notícias e projetos são atualizados pelos dados JSON; lançamentos do tesouro
+  são importados sem substituir dados já salvos.
+- O cartão "Saiba Mais" pode ser restaurado com o botão "Desfazer".
+

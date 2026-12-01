@@ -1,16 +1,38 @@
-# React + Vite
+# Câmara Municipal de Picos
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+Aplicação React com Vite para o site da Câmara Municipal de Vereadores de Picos.
 
-Currently, two official plugins are available:
+## Executar
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Dentro da pasta `frontend`:
 
-## React Compiler
+```powershell
+npm.cmd install
+npm.cmd run dev
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+O servidor será exibido no terminal.
 
-## Expanding the ESLint configuration
+## Comandos
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- `npm.cmd run dev`: inicia a aplicação React.
+- `npm.cmd run build`: gera o build de produção.
+- `npm.cmd run preview`: inicia o preview do build.
+- `npm.cmd run lint`: executa o ESLint.
+- `npm.cmd run format`: formata os arquivos JavaScript, JSX e CSS.
+
+## Estrutura
+
+- `src/App.jsx`: componentes e rotas da SPA.
+- `src/main.jsx`: ponto de entrada da aplicação React.
+- Bootstrap 5: biblioteca CSS importada pela aplicação.
+- `public/data`: dados JSON usados pela Fetch API.
+- `../css`: estilos compartilhados do projeto.
+- `../imgs`: imagens compartilhadas do projeto.
+
+## Dados
+
+Notícias e projetos são atualizados com respostas `fetch` de arquivos JSON.
+Os lançamentos do tesouro são importados uma vez para o `localStorage`, sem
+substituir os lançamentos já cadastrados. Tema, cookies, mensagens e login
+também utilizam o armazenamento do navegador.

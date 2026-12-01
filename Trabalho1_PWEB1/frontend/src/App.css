@@ -1,3 +1,9 @@
+.page-content {
+  display: flex;
+  flex: 1;
+  flex-direction: column;
+}
+
 .tema-botao {
   display: grid;
   width: 42px;
@@ -27,6 +33,32 @@
 
 .banner-contato {
   display: block;
+}
+
+.cookie-settings,
+.restaurar-card {
+  padding: 8px 14px;
+  border: 1px solid currentColor;
+  border-radius: 6px;
+  background: transparent;
+  color: inherit;
+  font: inherit;
+  cursor: pointer;
+}
+
+.cookie-settings {
+  color: #fff;
+}
+
+.restaurar-card {
+  justify-self: center;
+  color: var(--cor-principal);
+}
+
+.cookie-settings:focus-visible,
+.restaurar-card:focus-visible {
+  outline: 3px solid #ffd54a;
+  outline-offset: 3px;
 }
 
 .sem-resultados {

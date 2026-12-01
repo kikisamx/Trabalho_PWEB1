@@ -1,0 +1,23 @@
+[
+  {
+    "id": "f20261014",
+    "titulo": "Câmara aprova construção de nova praça no bairro Centro",
+    "data": "2026-10-14",
+    "imagem": "/imgs/noticiapraca.jpg",
+    "texto": "A Câmara Municipal de Picos aprovou, em sessão ordinária, o projeto que autoriza a construção de uma nova praça pública no bairro Centro."
+  },
+  {
+    "id": "f20261009",
+    "titulo": "Vereador propõe melhorias no transporte público municipal",
+    "data": "2026-10-09",
+    "imagem": "/imgs/noticiatranspotespublicos.jpg",
+    "texto": "O vereador Pedro Nunes apresentou à Câmara um projeto de lei que propõe a ampliação do transporte público de Picos."
+  },
+  {
+    "id": "f20261002",
+    "titulo": "Câmara aprova projeto que amplia atendimento na UBS do bairro Junco",
+    "data": "2026-10-02",
+    "imagem": "/imgs/noticiaUBS.jpg",
+    "texto": "Os vereadores aprovaram o projeto que amplia o atendimento da Unidade Básica de Saúde do bairro Junco."
+  }
+]

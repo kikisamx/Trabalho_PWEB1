@@ -1,0 +1,14 @@
+[
+  {
+    "descricao": "Recursos para reforma da praça",
+    "tipo": "Receita",
+    "valor": 150000,
+    "data": "2026-10-14"
+  },
+  {
+    "descricao": "Compra de equipamentos de enfermagem",
+    "tipo": "Despesa",
+    "valor": 42800,
+    "data": "2026-10-02"
+  }
+]
