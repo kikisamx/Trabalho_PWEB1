@@ -75,18 +75,35 @@ Corrigido:
 Entrega final
 
 Adicionado:
-- Bootstrap 5 como dependência do frontend Vite.
-- Pasta frontend/public com o favicon oficial e os arquivos JSON de notícias,
-  projetos e tesouro em data/.
-- Carregamento dos dados JSON por Fetch.
-- Opção para reabrir as configurações de cookies.
-- Rotas React para as páginas públicas e para os painéis administrativos.
+- Aplicação convertida em SPA com Vite + React na pasta frontend, com
+  roteamento client-side (React Router): navegação entre as páginas sem
+  recarregar, rota protegida do painel (/admin) e página 404.
+- Todas as páginas migradas para componentes React: Início, A Câmara,
+  Projetos de Lei, Notícias, Tesouro, Fale Conosco, Login e painel
+  administrativo (notícias, vereadores e tesouro).
+- Componentes reutilizáveis: Header, Footer, Layout, AdminLayout,
+  CookieBanner, InfoVisita e CampoFoto.
+- Comunicação assíncrona com Fetch API (GET), por meio da camada
+  src/services, lendo os arquivos JSON de frontend/public/data
+  (noticias, vereadores, projetos e tesouro).
+- Bootstrap 5 instalado via npm e importado no projeto.
+- ESLint (linter) e Prettier (formatter) configurados, com scripts
+  npm run lint e npm run format.
+- README.md com as tecnologias utilizadas e como executar o projeto.
 
 Modificado:
-- Páginas que antes eram acessadas separadamente agora são exibidas pelas
-  rotas da aplicação React com Vite, reutilizando o conteúdo HTML existente.
-- Login e painel administrativo implementados como componentes JSX.
-- Notícias e projetos são atualizados pelos dados JSON; lançamentos do tesouro
-  são importados sem substituir dados já salvos.
-- O cartão "Saiba Mais" pode ser restaurado com o botão "Desfazer".
+- Armazenamento no navegador portado para React e mantido funcionando:
+  - localStorage: tema, tamanho da fonte, favoritos e lidas de notícias,
+    favoritos de vereadores e itens cadastrados no painel.
+  - sessionStorage: sessão do administrador, texto da busca, filtro de
+    notícias e rascunho do Fale Conosco.
+  - Cookies: aceite de cookies, última visita, contador de visitas,
+    última página visitada e usuário lembrado no login.
+- Busca do cabeçalho passou a filtrar notícias e vereadores.
+- Notícias, vereadores e lançamentos cadastrados no painel aparecem junto
+  com os dados dos arquivos JSON nas páginas públicas.
+- Imagens movidas para frontend/public/imgs e CSS para frontend/src/css.
 
+Corrigido:
+- Erro de lint do React 19 (setState dentro de efeito) no Layout.
+- Erro de sintaxe no cadastro de vereadores.
