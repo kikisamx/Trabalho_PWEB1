@@ -1,18 +1,8 @@
-:root {
-  --cor-principal: #1b3a57;
-  --cor-secundaria: #4a7a96;
-  --cor-fundo: #f2f2f2;
-  --cor-texto: #222;
-  --cor-pagina: #fff;
-  --cor-link: #1b3a57;
-  --cor-titulo: #1b3a57;
-}
-
-main h1 {
+﻿main h1 {
   color: var(--cor-link);
 }
 main h3 {
-  color: #1b3a57;
+  color: var(--cor-titulo);
   font-weight: 600;
   font-size: large;
 }
@@ -21,7 +11,7 @@ main h3 {
   border-radius: 10px;
   padding: 20px;
   margin: 4vh auto;
-  background-color: white;
+  background-color: var(--cor-pagina);
   box-shadow: -4px 4px 12px #d3d3d3;
   width: 90%;
 }
@@ -56,3 +46,5 @@ body {
   font-size: small;
   font-weight: normal;
 }
+
+

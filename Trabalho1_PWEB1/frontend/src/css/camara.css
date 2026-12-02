@@ -1,11 +1,4 @@
-:root {
-  --cor-principal: #1b3a57;
-  --cor-secundaria: #4a7a96;
-  --cor-fundo: #f2f2f2;
-  --cor-texto: #222;
-}
-
-h1,
+﻿h1,
 h2 {
   color: var(--cor-secundaria);
 }
@@ -43,3 +36,4 @@ h2 {
   margin: 0 30px 16px;
   text-align: justify;
 }
+

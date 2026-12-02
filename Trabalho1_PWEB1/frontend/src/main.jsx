@@ -7,6 +7,13 @@ import "./css/novos-estilos.css";
 import "./css/bootstrap.css";
 import App from "./App.jsx";
 
+try {
+  const t = localStorage.getItem("tema") || "claro";
+  document.documentElement.dataset.tema = t;
+} catch {
+  // localStorage indisponível: segue no tema claro
+}
+
 createRoot(document.getElementById("root")).render(
   <StrictMode>
     <BrowserRouter>

@@ -2,6 +2,7 @@
   {
     "id": 1,
     "titulo": "Construção de matadouro",
+    "autor": "Maria José",
     "status": "Aprovado",
     "oficio": "OFICIO N°.002/2026",
     "data": "2026-11-27"
@@ -9,6 +10,7 @@
   {
     "id": 2,
     "titulo": "Ampliação do horário da UBS do bairro Junco",
+    "autor": "Tidinha Meneghel",
     "status": "Em tramitação",
     "oficio": "OFICIO N°.003/2026",
     "data": "2026-11-27"
@@ -16,8 +18,81 @@
   {
     "id": 3,
     "titulo": "Coleta seletiva nos bairros do município",
+    "autor": "Agatha Nunes",
     "status": "Em análise",
     "oficio": "OFICIO N°.004/2026",
     "data": "2026-11-27"
+  },
+  {
+    "id": 4,
+    "titulo": "Reforma e acessibilidade do mercado público",
+    "autor": "Igona",
+    "status": "Aprovado",
+    "oficio": "OFICIO N°.005/2026",
+    "data": "2026-11-04"
+  },
+  {
+    "id": 5,
+    "titulo": "Passe livre para estudantes da rede pública",
+    "autor": "Kylie Gui",
+    "status": "Em tramitação",
+    "oficio": "OFICIO N°.006/2026",
+    "data": "2026-11-16"
+  },
+  {
+    "id": 6,
+    "titulo": "Criação do Dia Municipal da Cultura Popular",
+    "autor": "Dolly Parton",
+    "status": "Aprovado",
+    "oficio": "OFICIO N°.007/2026",
+    "data": "2026-10-20"
+  },
+  {
+    "id": 7,
+    "titulo": "Instalação de iluminação em LED nas praças",
+    "autor": "Gominho",
+    "status": "Em análise",
+    "oficio": "OFICIO N°.008/2026",
+    "data": "2026-10-25"
+  },
+  {
+    "id": 8,
+    "titulo": "Programa de hortas comunitárias nas escolas",
+    "autor": "Nazaré",
+    "status": "Em tramitação",
+    "oficio": "OFICIO N°.009/2026",
+    "data": "2026-11-02"
+  },
+  {
+    "id": 9,
+    "titulo": "Regulamentação de feiras livres aos domingos",
+    "autor": "João Pedro",
+    "status": "Rejeitado",
+    "oficio": "OFICIO N°.010/2026",
+    "data": "2026-09-30"
+  },
+  {
+    "id": 10,
+    "titulo": "Construção de ciclovia na avenida principal",
+    "autor": "Gretchen",
+    "status": "Em análise",
+    "oficio": "OFICIO N°.011/2026",
+    "data": "2026-11-10"
+  },
+  {
+    "id": 11,
+    "titulo": "Campanha permanente de vacinação em escolas",
+    "autor": "Valeria Almeida",
+    "status": "Aprovado",
+    "oficio": "OFICIO N°.012/2026",
+    "data": "2026-10-12"
+  },
+  {
+    "id": 12,
+    "titulo": "Wi-Fi gratuito em praças e terminais",
+    "autor": "Rodrigo Apresentador",
+    "status": "Em tramitação",
+    "oficio": "OFICIO N°.013/2026",
+    "data": "2026-11-18"
   }
 ]

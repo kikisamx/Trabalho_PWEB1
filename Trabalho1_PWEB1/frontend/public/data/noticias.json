@@ -11,7 +11,7 @@
     "titulo": "Vereador propõe melhorias no transporte público municipal",
     "data": "2026-10-09",
     "imagem": "/imgs/noticiatranspotespublicos.jpg",
-    "texto": "O vereador Pedro Nunes apresentou à Câmara um projeto de lei que propõe a ampliação do transporte público de Picos."
+    "texto": "O assessor Gominho apresentou à Câmara um projeto de lei que propõe a ampliação do transporte público de Picos."
   },
   {
     "id": "f20261002",
@@ -19,5 +19,54 @@
     "data": "2026-10-02",
     "imagem": "/imgs/noticiaUBS.jpg",
     "texto": "Os vereadores aprovaram o projeto que amplia o atendimento da Unidade Básica de Saúde do bairro Junco."
+  },
+  {
+    "id": "f20261021",
+    "titulo": "Sessão solene homenageia professores da rede municipal",
+    "data": "2026-10-21",
+    "imagem": "/imgs/noticiaalunos.jpg",
+    "texto": "A Câmara realizou sessão solene em homenagem aos professores da rede municipal de ensino, com entrega de moções de aplauso a 15 educadores."
+  },
+  {
+    "id": "f20261028",
+    "titulo": "Vereadores debatem coleta seletiva em audiência pública",
+    "data": "2026-10-28",
+    "imagem": "/imgs/noticiacoleta.jpg",
+    "texto": "Moradores e vereadores participaram de audiência pública para discutir a implantação da coleta seletiva nos bairros do município."
+  },
+  {
+    "id": "f20261104",
+    "titulo": "Câmara aprova reforma do mercado público municipal",
+    "data": "2026-11-04",
+    "imagem": "/imgs/noticiafeira.jpg",
+    "texto": "Por 12 votos a 3, o plenário aprovou a reforma do mercado público, que inclui nova cobertura, bancas padronizadas e acessibilidade."
+  },
+  {
+    "id": "f20261111",
+    "titulo": "Câmara se reúne com associações de bairro para ouvir demandas",
+    "data": "2026-11-11",
+    "imagem": "/imgs/noticiareuniao.jpg",
+    "texto": "Vereadores e assessores receberam lideranças de associações de bairro e registraram pedidos sobre saúde, limpeza urbana e iluminação."
+  },
+  {
+    "id": "f20261116",
+    "titulo": "Projeto prevê iluminação em LED nas praças da cidade",
+    "data": "2026-11-16",
+    "imagem": "/imgs/noticiapostes.jpg",
+    "texto": "Foi apresentado à Câmara projeto que prevê a troca da iluminação das praças por lâmpadas de LED, com economia de energia e mais segurança."
+  },
+  {
+    "id": "f20261120",
+    "titulo": "Câmara aprova medidas de acessibilidade em prédios públicos",
+    "data": "2026-11-20",
+    "imagem": "/imgs/noticiaacessibilidade.jpg",
+    "texto": "O plenário aprovou medidas que preveem rampas, sinalização e banheiros adaptados nos prédios públicos do município."
+  },
+  {
+    "id": "f20261125",
+    "titulo": "Orçamento de 2027 é aprovado em sessão extraordinária",
+    "data": "2026-11-25",
+    "imagem": "/imgs/noticiaaprovamento.jpg",
+    "texto": "Os vereadores se reuniram em sessão extraordinária e aprovaram a proposta orçamentária do município para 2027."
   }
 ]

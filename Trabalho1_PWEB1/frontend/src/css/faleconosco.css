@@ -1,20 +1,13 @@
-* {
+﻿* {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
-:root {
-  --cor-principal: #1b3a57;
-  --cor-secundaria: #4a7a96;
-  --cor-fundo: #f2f2f2;
-  --cor-texto: #222;
-}
-
 body {
   font-family: Arial, Helvetica, sans-serif;
   color: var(--cor-texto);
-  background-color: #fff;
+  background-color: var(--cor-pagina);
   line-height: 1.5;
 }
 
@@ -226,3 +219,5 @@ footer {
 footer a {
   color: white;
 }
+
+

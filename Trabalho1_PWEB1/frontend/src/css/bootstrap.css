@@ -609,3 +609,45 @@ footer {
     transition-duration: 0.01ms !important;
   }
 }
+
+
+/* Cabeçalho: nav com largura mínima e busca que não vaza */
+header nav {
+  flex: 1 1 480px;
+}
+
+header nav ul li a {
+  white-space: nowrap;
+}
+
+.busca {
+  flex: 0 1 auto;
+  width: auto;
+  min-width: 0;
+  flex-wrap: nowrap;
+  justify-content: flex-end;
+}
+
+.busca input {
+  width: clamp(140px, 22vw, 320px);
+  min-width: 0;
+  background-color: #fff;
+  color: #222;
+}
+
+[data-tema="escuro"] .card,
+[data-tema="escuro"] .noticia,
+[data-tema="escuro"] .vereador,
+[data-tema="escuro"] .cardProjeto,
+[data-tema="escuro"] .resumo-item,
+[data-tema="escuro"] .tabela-tesouro,
+[data-tema="escuro"] .contato {
+  --bs-card-bg: var(--cor-fundo);
+  --bs-table-bg: var(--cor-fundo);
+  background-color: var(--cor-fundo);
+  border-color: rgba(255, 255, 255, 0.08);
+}
+
+html[data-tema="escuro"] .cardProjeto {
+  background-color: #243039 !important;
+}
