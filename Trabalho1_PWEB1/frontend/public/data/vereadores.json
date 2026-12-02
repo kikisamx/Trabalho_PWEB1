@@ -1,0 +1,26 @@
+[
+  {
+    "id": "maria-jose",
+    "nome": "Maria José",
+    "cargo": "PRESIDENTA",
+    "foto": "/imgs/vereadores/maria-jose.jpg",
+    "email": "maria.jose@picos.pi.gov.br",
+    "biografia": "Figura de grande influência no cenário político e cultural do Floptok, Maria José conquistou seu espaço por meio de sua personalidade marcante e posicionamentos inesquecíveis. À frente da Câmara, promete defender os interesses da população, fiscalizar os acontecimentos e garantir que ninguém saia impune dos acontecimentos mais recentes."
+  },
+  {
+    "id": "igona",
+    "nome": "Igona",
+    "cargo": "VICE-PRESIDENTA",
+    "foto": "/imgs/vereadores/igona.jpg",
+    "email": "igona@picos.pi.gov.br",
+    "biografia": "Conhecida por sua presença marcante e personalidade inconfundível, Igona chegou à política do Floptok prometendo revolucionar a administração pública. Como vice-presidenta, atua na defesa da liberdade de expressão, da autenticidade e do direito de cada cidadão viver seu próprio momento de diva."
+  },
+  {
+    "id": "tidinha",
+    "nome": "Tidinha Meneghel",
+    "cargo": "1ª SECRETÁRIA",
+    "foto": "/imgs/vereadores/tidinha.jpg",
+    "email": "tidinha.meneghel@picos.pi.gov.br",
+    "biografia": "Conhecida por sua personalidade comunicativa e presença marcante, Tidinha assumiu seu mandato com o compromisso de contribuir para o desenvolvimento de Picos. Como primeira secretária, participa da organização das sessões legislativas e do registro das atividades parlamentares."
+  }
+]

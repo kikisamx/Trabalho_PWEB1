@@ -1,0 +1,226 @@
+.oculto-js {
+  display: none !important;
+}
+
+/* Controle de tamanho da fonte (A- e A+) */
+.controle-fonte {
+  display: inline-flex;
+  gap: 4px;
+  margin-left: 8px;
+}
+
+header .controle-fonte button {
+  cursor: pointer;
+  padding: 4px 10px;
+  border: none;
+  border-radius: 2px;
+  background-color: var(--cor-secundaria);
+  color: #fff;
+  font: inherit;
+}
+
+header .controle-fonte button:hover:not(:disabled) {
+  filter: brightness(1.15);
+}
+
+header .controle-fonte button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}
+
+/* Favoritos */
+.btn-favorito {
+  cursor: pointer;
+  padding: 4px 10px;
+  border: 1px solid #c0392b;
+  border-radius: 6px;
+  background: transparent;
+  color: #c0392b;
+  font: inherit;
+}
+
+.btn-favorito[aria-pressed="true"] {
+  background: #c0392b;
+  color: #fff;
+}
+
+/* Notícia lida */
+.selo-lida {
+  display: inline-block;
+  margin-left: 8px;
+  padding: 2px 8px;
+  border-radius: 10px;
+  background: #2e7d32;
+  color: #fff;
+  font-size: 0.8em;
+}
+
+.noticia-item.lida {
+  opacity: 0.8;
+}
+
+/* Vereador favorito */
+.vereador.favorito {
+  border-left: 4px solid #f1c40f;
+}
+
+/* Filtro de notícias */
+.filtro-noticias {
+  margin: 16px 0;
+}
+
+.filtro-noticias select {
+  padding: 4px 8px;
+  font: inherit;
+}
+
+/* Botão de fechar card */
+.com-fechar {
+  position: relative;
+}
+
+.fechar-card {
+  position: absolute;
+  top: 6px;
+  right: 6px;
+  width: 28px;
+  height: 28px;
+  border: none;
+  border-radius: 50%;
+  cursor: pointer;
+  background: rgba(0, 0, 0, 0.6);
+  color: #fff;
+  font-size: 18px;
+  line-height: 1;
+}
+
+/* Mensagem de envio do formulário de contato */
+.mensagem-envio {
+  margin-top: 12px;
+  font-weight: bold;
+  color: #2e7d32;
+}
+
+.menu-admin {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+  margin-bottom: 24px;
+}
+
+.menu-admin a {
+  padding: 8px 16px;
+  border: 1px solid var(--cor-secundaria);
+  border-radius: 6px;
+  background: var(--cor-fundo);
+  color: var(--cor-link);
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.menu-admin a[aria-current="page"] {
+  background: var(--cor-principal);
+  color: #fff;
+}
+
+.form-noticia select {
+  padding: 8px;
+  font: inherit;
+  border: 1px solid #aaa;
+  border-radius: 4px;
+  background-color: var(--cor-pagina);
+  color: var(--cor-texto);
+}
+
+.lista-cadastradas button {
+  margin-top: 6px;
+  padding: 4px 10px;
+  cursor: pointer;
+}
+
+.resumo-admin {
+  margin-bottom: 12px;
+  font-weight: bold;
+}
+
+.resumo-tesouro {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+
+.resumo-item {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  padding: 16px 20px;
+  border: 1px solid rgba(23, 59, 87, 0.09);
+  border-radius: 0.9rem;
+  background: var(--cor-pagina);
+  box-shadow: var(--sombra-suave);
+}
+
+.resumo-item strong {
+  font-size: 1.4em;
+}
+
+.positivo {
+  color: #2e7d32;
+}
+
+.negativo {
+  color: #c0392b;
+}
+
+[data-tema="escuro"] .positivo {
+  color: #66bb6a;
+}
+
+[data-tema="escuro"] .negativo {
+  color: #ef7b6f;
+}
+
+.tabela-rolavel {
+  overflow-x: auto;
+}
+
+.tabela-tesouro {
+  width: 100%;
+  border-collapse: collapse;
+  background: var(--cor-pagina);
+  color: var(--cor-texto);
+}
+
+.tabela-tesouro th,
+.tabela-tesouro td {
+  padding: 12px 14px;
+  text-align: left;
+  border-bottom: 1px solid rgba(128, 128, 128, 0.25);
+}
+
+.tabela-tesouro th {
+  background: var(--cor-principal);
+  color: #fff;
+}
+
+.tabela-tesouro td.valor {
+  text-align: right;
+  white-space: nowrap;
+  font-weight: bold;
+}
+
+.tabela-tesouro tr.tipo-receita td.valor {
+  color: #2e7d32;
+}
+
+.tabela-tesouro tr.tipo-despesa td.valor {
+  color: #c0392b;
+}
+
+[data-tema="escuro"] .tabela-tesouro tr.tipo-receita td.valor {
+  color: #66bb6a;
+}
+
+[data-tema="escuro"] .tabela-tesouro tr.tipo-despesa td.valor {
+  color: #ef7b6f;
+}
