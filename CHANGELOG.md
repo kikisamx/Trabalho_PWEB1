@@ -59,7 +59,7 @@
   - Mostra a mensagem "Nenhum resultado encontrado" quando nada bate.
   - Ao apertar Enter ou clicar na lupa, a página rola até o primeiro resultado.
 - Regra `[hidden] { display: none !important; }` no `padrao.css`, para os itens filtrados realmente sumirem.
--Mudança de tema salva em `localStorage`
+- Mudança de tema salva em `localStorage`
 
 ### Corrigido
 - Formulário de pesquisa, que recarregava a página ao apertar Enter.
@@ -94,10 +94,23 @@
 - Tag `</head>` duplicada em `cadastroNoticias.html`.
 - Conflito de merge no `login.html`, resolvido juntando os `<script>` e `<link>` dos dois lados.
 
+## 20/11/2026 - Entrega parcial 1 (Trabalho 03)
+
+### Adicionado
+- Bootstrap 5.3.3 via CDN nas seis páginas HTML: `index`, notícias, Câmara, fale conosco, login e cadastro de notícias.
+- Arquivo `css/bootstrap.css` com estilos personalizados para complementar o Bootstrap e manter a identidade visual do site.
+- Classes do Bootstrap em elementos existentes, incluindo `container`, `row`, `card`, `form-control` e `table`.
+
+### Alterado
+- Cabeçalho e navegação reorganizados para telas grandes e celulares.
+- Barra de pesquisa ampliada em aproximadamente 90 px no desktop, mantendo o comportamento responsivo em telas menores.
+- Cartões de notícias e vereadores, formulários, tabela de contatos e rodapé com ajustes visuais, como cores, espaçamentos, bordas e sombras.
+- Estilos de foco e preferência por movimento reduzido incluídos.
+
 ## 26/11/2026
 
 ### Adicionado
-- Perfis novos adicinados na pagina "A Câmara", com cargos, biografias e e-mails.
+- Perfis novos adicionados na página "A Câmara", com cargos, biografias e e-mails.
 
 ### Alterado
 - Título da página "A Câmara" para "Vereadores e Equipe".
@@ -151,3 +164,27 @@
 ### Alterado
 - Cards de projetos de lei com cor própria no tema escuro (`padrao.css`).
 - `projetosDeLei.html` passou a carregar `cookies.js`, `tema.js`, `armazenamento.js` e `preferencias.js`, para o tema escuro e o tamanho da fonte funcionarem na página.
+
+## 01/12/2026 - Entrega final (Trabalho 03)
+
+### Adicionado
+- Aplicação convertida em SPA com Vite + React na pasta `frontend`, com roteamento client-side (React Router): navegação entre as páginas sem recarregar, rota protegida do painel (`/admin`) e página 404.
+- Todas as páginas migradas para componentes React: Início, A Câmara, Projetos de Lei, Notícias, Tesouro, Fale Conosco, Login e painel administrativo (notícias, vereadores e tesouro).
+- Componentes reutilizáveis: `Header`, `Footer`, `Layout`, `AdminLayout`, `CookieBanner`, `InfoVisita` e `CampoFoto`.
+- Comunicação assíncrona com Fetch API (GET), por meio da camada `src/services`, lendo os arquivos JSON de `frontend/public/data` (`noticias`, `vereadores`, `projetos` e `tesouro`).
+- Bootstrap 5 instalado via npm e importado no projeto.
+- ESLint (linter) e Prettier (formatter) configurados, com scripts `npm run lint` e `npm run format`.
+- `README.md` com as tecnologias utilizadas e como executar o projeto.
+
+### Alterado
+- Armazenamento no navegador portado para React e mantido funcionando:
+  - `localStorage`: tema, tamanho da fonte, favoritos e lidas de notícias, favoritos de vereadores e itens cadastrados no painel.
+  - `sessionStorage`: sessão do administrador, texto da busca, filtro de notícias e rascunho do Fale Conosco.
+  - Cookies: aceite de cookies, última visita, contador de visitas, última página visitada e usuário lembrado no login.
+- Busca do cabeçalho passou a filtrar notícias e vereadores.
+- Notícias, vereadores e lançamentos cadastrados no painel aparecem junto com os dados dos arquivos JSON nas páginas públicas.
+- Imagens movidas para `frontend/public/imgs` e CSS para `frontend/src/css`.
+
+### Corrigido
+- Erro de lint do React 19 (`setState` dentro de efeito) no `Layout`.
+- Erro de sintaxe no cadastro de vereadores.
